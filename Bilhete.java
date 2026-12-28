@@ -20,7 +20,18 @@ public class Bilhete {
 
         for(int i = 0; i < resultadoSorteio.length; i++) {
 
-            resultadoSorteio[i] = random.nextInt(60) + 1;
+            int numero;
+
+            numero = random.nextInt(60) + 1;
+            resultadoSorteio[i] = numero;
+
+            for(int j = 0; j < i; j++) {
+                if(resultadoSorteio[j] == numero) {
+                    i--;   
+                    break;
+                } 
+            }
+
         }
     
         Arrays.sort(resultadoSorteio);
