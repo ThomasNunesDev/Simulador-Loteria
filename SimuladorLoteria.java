@@ -25,6 +25,12 @@ public class SimuladorLoteria {
                 System.out.println("Digite o " + (i + 1) +  "° número: ");
                 int escolha = sc.nextInt();
 
+                if(escolha < 1 || escolha > 60) {
+                    System.out.println("Número inválido!");
+                    i--;
+                    continue;
+                }
+
                 numerosEscolhidos[i] = escolha;
 
                 for(int j = 0; j < i; j++) {
