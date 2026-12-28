@@ -2,7 +2,6 @@
  * Loteria
  */
 
-//import java.util.Arrays;
 import java.util.Scanner;
 import java.util.ArrayList;
 
@@ -54,16 +53,16 @@ public class SimuladorLoteria {
 
             if(resposta.equals("n")) {
                 break;
-            } else {
-
             }
         }
     
-        // Realizar o sorteio para cada bilhete
+        // Realizar o sorteio para os bilhetes
         System.out.println("Realizando o sorteio...");
+
+        Bilhete.realizarSorteio();
+        Bilhete.exibirSorteio();
         
         for(Bilhete bilhete : bilhetes) {
-            bilhete.realizarSorteio();
             bilhete.exibirResultados();
         }
     

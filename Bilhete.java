@@ -5,14 +5,14 @@ import java.util.Random;
 public class Bilhete {
     
     private int[] numerosEscolhidos;
-    private int[] resultadoSorteio;
+    private static int[] resultadoSorteio;
 
     public Bilhete(int[] numerosEscolhidos) {
         this.numerosEscolhidos = numerosEscolhidos;
     }
 
     // Método para realizar o sorteio
-    public void realizarSorteio() {
+    public static void realizarSorteio() {
 
         Random random = new Random();
 
@@ -42,9 +42,9 @@ public class Bilhete {
 
         int acertos = 0;
 
-        for(int numerosEscolhido : numerosEscolhidos) {
+        for(int numeroEscolhido : numerosEscolhidos) {
             for(int numeroSorteado : resultadoSorteio) {
-                if(numerosEscolhido == numeroSorteado) {
+                if(numeroEscolhido == numeroSorteado) {
                     acertos++;
                 }
             }
@@ -57,7 +57,6 @@ public class Bilhete {
     // Exibir os resultados
     public void exibirResultados() {
         System.out.println("Números escolhidos: " + Arrays.toString(numerosEscolhidos));
-        System.out.println("Números sorteados: " + Arrays.toString(resultadoSorteio));
     
         int acertos = contarAcertos();
 
@@ -70,6 +69,10 @@ public class Bilhete {
         }
 
         System.out.println("");
+    }
+
+    public static void exibirSorteio() {
+        System.out.println("Números sorteados: " + Arrays.toString(resultadoSorteio));
     }
 
 
