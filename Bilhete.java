@@ -50,7 +50,14 @@ public class Bilhete {
     
         int acertos = contarAcertos();
 
-        System.out.println("Você acertou " + acertos + " números!");
+        if(acertos == 0) {
+            System.out.println("Você não acertou nenhum número.");
+        } else if (acertos == 1 ) {
+            System.out.println("Você acertou 1 número!");
+        } else {
+            System.out.println("Você acertou " + acertos + " números!");
+        }
+
         System.out.println("");
     }
 
