@@ -22,9 +22,18 @@ public class SimuladorLoteria {
 
             //Usuário(a) escolhe os números
             for(int i = 0; i < numerosEscolhidos.length; i++) {
-                System.out.println("Digite o número " + (i + 1) + ":");
+                System.out.println("Digite o " + (i + 1) +  "° número: ");
+                int escolha = sc.nextInt();
 
-                numerosEscolhidos[i] = sc.nextInt();
+                numerosEscolhidos[i] = escolha;
+
+                for(int j = 0; j < i; j++) {
+                    if(numerosEscolhidos[j] == escolha) {
+                        System.out.println("Você já escolheu esse número.");
+                        i--;
+                        break;
+                    }
+                }
             }
 
             // Criando o bilhete com os números escolhidos
