@@ -5,7 +5,7 @@ Simulador de loteria em Java, executado no terminal. Você registra um ou mais b
 ## Funcionalidades
 
 - Registro de vários bilhetes
-- Sorteio de 6 números para cada bilhete
+- Sorteio único para todos os bilhete
 - Exibição dos números escolhidos, dos sorteados e do total de acertos
 
 ## Tecnologias
