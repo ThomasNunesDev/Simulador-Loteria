@@ -36,6 +36,6 @@ java SimuladorLoteria
 
 ## Melhorias futuras
 
-- Sortear entre 1 e 60, sem números repetidos
-- Validar os números digitados
-- Usar um único sorteio para todos os bilhetes
+
+
+
