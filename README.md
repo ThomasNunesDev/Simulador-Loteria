@@ -34,7 +34,7 @@ java SimuladorLoteria
 | `SimuladorLoteria.java` | Lê os bilhetes e inicia os sorteios |
 | `Bilhete.java` | Guarda os números, sorteia e conta os acertos |
 
-## Melhorias futuras
+
 
 
 
